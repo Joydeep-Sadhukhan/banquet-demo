@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aura Heights - Experience events that defy gravity in our elite banquet hall." />
+    <title>Aura Heights | Antigravity Luxury</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#1A1A1A] text-white font-sans antialiased overflow-x-hidden selection:bg-[#D4AF37] selection:text-black">
+    <div id="app" class="px-4 md:px-12 relative min-h-screen">
+      <!-- Navigation (Simple) -->
+      <nav class="sticky top-0 z-50 transition-all duration-300 backdrop-blur-md bg-black/20 border-b border-x border-white/5 rounded-b-2xl py-4 -mx-4 md:-mx-0 md:rounded-t-none"> <!-- Adjusted for sticky context -->
+        <div class="container mx-auto px-6 flex justify-between items-center">
+          <a href="#" class="text-2xl font-serif font-bold text-[#D4AF37] tracking-wider hover:text-white transition-colors">AURA HEIGHTS</a>
+          
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest font-light">
+            <a href="#about" class="hover:text-[#D4AF37] transition-colors">About</a>
+            <a href="#gallery" class="hover:text-[#D4AF37] transition-colors">Gallery</a>
+            <a href="#contact" class="hover:text-[#D4AF37] transition-colors">Contact</a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#1A1A1A] border-b border-white/10 backdrop-blur-xl shadow-2xl">
+          <div class="flex flex-col py-6 px-6 space-y-6 text-center">
+            <a href="#about" class="text-lg uppercase tracking-widest hover:text-[#D4AF37] transition-colors">About</a>
+            <a href="#gallery" class="text-lg uppercase tracking-widest hover:text-[#D4AF37] transition-colors">Gallery</a>
+            <a href="#contact" class="text-lg uppercase tracking-widest hover:text-[#D4AF37] transition-colors">Contact</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Main Content Container with Margins Removed (Padding Handles It) -->
+      <main class="relative rounded-b-2xl overflow-hidden border-x border-b border-white/5 shadow-2xl mt-4">
+      <!-- Hero Section -->
+      <header class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+        <!-- Background Image with Parallax Effect -->
+        <div class="absolute inset-0 z-0">
+          <img 
+            src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+            alt="Luxury Banquet Hall" 
+            class="w-full h-full object-cover scale-110 animate-pulse-slow opacity-80"
+            style="animation-duration: 20s;"
+          />
+          <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-[#1A1A1A]"></div>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+          <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 text-white leading-tight animate-float drop-shadow-[0_10px_10px_rgba(0,0,0,0.5)]">
+            Events that <span class="text-[#D4AF37] italic">Defy Gravity</span>
+          </h1>
+          <p class="text-lg md:text-xl font-light tracking-wide text-gray-200 max-w-2xl mx-auto mb-10 opacity-0 animate-fade-in-up" style="animation-delay: 0.5s; animation-fill-mode: forwards;">
+            Experience the ethereal elegance of floating luxury at Aura Heights.
+          </p>
+          <a href="#contact" class="inline-block px-8 py-4 bg-white/10 hover:bg-[#D4AF37] hover:text-black border border-white/30 backdrop-blur-md rounded-full text-sm uppercase tracking-widest transition-all duration-300 transform hover:scale-105 shadow-[0_0_20px_rgba(212,175,55,0.3)]">
+            Book Your Experience
+          </a>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+          <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+      </header>
+
+      <!-- About Section -->
+      <section id="about" class="py-24 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-20 right-0 w-64 h-64 bg-[#D4AF37]/10 rounded-full blur-[100px] -z-10"></div>
+        <div class="absolute bottom-20 left-0 w-96 h-96 bg-blue-500/5 rounded-full blur-[120px] -z-10"></div>
+
+        <div class="container mx-auto px-6">
+          <div class="max-w-4xl mx-auto">
+            <!-- Floating Glass Card -->
+            <div class="glass-card p-12 md:p-16 relative transform transition-transform hover:-translate-y-2 duration-700 animate-on-scroll opacity-0 translate-y-10" id="about-card">
+              <div class="absolute -top-6 -left-6 w-20 h-20 border-t-2 border-l-2 border-[#D4AF37]/50"></div>
+              <div class="absolute -bottom-6 -right-6 w-20 h-20 border-b-2 border-r-2 border-[#D4AF37]/50"></div>
+              
+              <h2 class="text-3xl md:text-4xl font-serif text-center mb-8">
+                <span class="border-b border-[#D4AF37]/50 pb-2">Antigravity Luxury</span>
+              </h2>
+              <p class="text-gray-300 leading-relaxed text-center text-lg font-light mb-6">
+                Welcome to a venue where gravity feels optional. At Aura Heights, we combine futuristic design with timeless elegance. 
+                Our floating glass architecture, suspended crystal installations, and weightless ambiance create an otherworldly experience for your most precious moments.
+              </p>
+              <div class="flex justify-center gap-8 mt-10">
+                <div class="text-center">
+                  <span class="block text-3xl font-serif text-[#D4AF37]">500+</span>
+                  <span class="text-xs uppercase tracking-widest text-gray-500">Guests</span>
+                </div>
+                <div class="text-center">
+                  <span class="block text-3xl font-serif text-[#D4AF37]">∞</span>
+                  <span class="text-xs uppercase tracking-widest text-gray-500">Memories</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="py-24 relative">
+        <div class="container mx-auto px-6 space-y-32">
+          <!-- Feature 1 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center animate-on-scroll opacity-0 translate-y-10">
+            <div class="order-1">
+              <h3 class="text-3xl md:text-4xl font-serif text-[#D4AF37] mb-6">Ethereal Floral Installations</h3>
+              <p class="text-gray-300 leading-relaxed text-lg font-light">
+                Our signature hanging gardens defy gravity, creating a canopy of blooms that float above your guests. Exquisite orchids, cascading wisteria, and floating roses create an immersive botanical experience like no other, turning your event into a suspended paradise.
+              </p>
+            </div>
+            <div class="order-2 relative group">
+              <div class="absolute -inset-4 bg-[#D4AF37]/20 rounded-xl blur-lg opacity-0 group-hover:opacity-100 transition duration-700"></div>
+              <img 
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2070" 
+                class="rounded-xl shadow-2xl relative z-10 w-full h-[400px] object-cover transform transition-transform duration-700 hover:-translate-y-2 hover:rotate-1 hover:scale-105" 
+                alt="Floating Floral Arrangements"
+              >
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center animate-on-scroll opacity-0 translate-y-10">
+            <div class="order-1">
+              <h3 class="text-3xl md:text-4xl font-serif text-[#D4AF37] mb-6">Levitating Gastronomy</h3>
+              <p class="text-gray-300 leading-relaxed text-lg font-light">
+                Experience culinary art that floats. From suspended hors d'oeuvres to anti-gravity cakes that hang in mid-air, our culinary presentation is as spectacular as the flavors themselves. We elevate fine dining to new heights, quite literally.
+              </p>
+            </div>
+            <div class="order-2 relative group">
+              <div class="absolute -inset-4 bg-[#D4AF37]/20 rounded-xl blur-lg opacity-0 group-hover:opacity-100 transition duration-700"></div>
+              <img 
+                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974" 
+                class="rounded-xl shadow-2xl relative z-10 w-full h-[400px] object-cover transform transition-transform duration-700 hover:-translate-y-2 hover:rotate-1 hover:scale-105" 
+                alt="Exquisite Catering"
+              >
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center animate-on-scroll opacity-0 translate-y-10">
+            <div class="order-1">
+              <h3 class="text-3xl md:text-4xl font-serif text-[#D4AF37] mb-6">Suspended Illumination</h3>
+              <p class="text-gray-300 leading-relaxed text-lg font-light">
+                Thousands of floating candles and crystal pendants create a star-filled sky indoors. Our lighting design simulates a weightless atmosphere, bathing your event in a warm, celestial glow that enhances the ethereal mood of the evening.
+              </p>
+            </div>
+            <div class="order-2 relative group">
+              <div class="absolute -inset-4 bg-[#D4AF37]/20 rounded-xl blur-lg opacity-0 group-hover:opacity-100 transition duration-700"></div>
+              <img 
+                src="https://images.unsplash.com/photo-1543615671-6c17e3357597?q=80&w=2071" 
+                class="rounded-xl shadow-2xl relative z-10 w-full h-[400px] object-cover transform transition-transform duration-700 hover:-translate-y-2 hover:rotate-1 hover:scale-105" 
+                alt="Candlelight Ambiance"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery" class="py-24 bg-black/20">
+        <div class="container mx-auto px-6">
+          <h2 class="text-4xl md:text-5xl font-serif text-center mb-16 relative inline-block left-1/2 transform -translate-x-1/2">
+            The Collection
+            <span class="absolute -bottom-4 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#D4AF37] to-transparent"></span>
+          </h2>
+          
+          <!-- Endless Scrolling Marquee -->
+          <div class="relative group/gallery overflow-hidden">
+            <!-- Fade masks for edges -->
+            <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#1A1A1A] to-transparent z-10 pointer-events-none"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#1A1A1A] to-transparent z-10 pointer-events-none"></div>
+
+            <div class="flex gap-8 animate-infinite-scroll hover:pause">
+              <!-- Set 1 -->
+              <!-- Gallery Item 1 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=1769&q=80" 
+                  alt="Event Detail" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+              
+              <!-- Gallery Item 2 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Banquet Setup" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+
+              <!-- Gallery Item 3 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Luxury Table" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+              
+              <!-- Gallery Item 4 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1519225421980-715cb0202128?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Grand Entrance" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+
+              <!-- Gallery Item 5 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1514395465013-2edbd3399999?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Fine Dining" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+              
+               <!-- Gallery Item 6 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1464366400600-7168b8af0bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1769&q=80" 
+                  alt="Celebration" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+
+              <!-- Set 2 (Duplicate for Seamless Loop) -->
+              <!-- Gallery Item 1 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=1769&q=80" 
+                  alt="Event Detail" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+              
+              <!-- Gallery Item 2 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1520854221256-17451cc330e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Banquet Setup" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+
+              <!-- Gallery Item 3 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Luxury Table" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+              
+              <!-- Gallery Item 4 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1519225421980-715cb0202128?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Grand Entrance" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+
+              <!-- Gallery Item 5 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1514395465013-2edbd3399999?ixlib=rb-4.0.3&auto=format&fit=crop&w=1770&q=80" 
+                  alt="Fine Dining" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+              
+               <!-- Gallery Item 6 -->
+              <div class="flex-none w-[280px] md:w-[400px] group relative overflow-hidden rounded-lg aspect-[3/4]">
+                <img 
+                  src="https://images.unsplash.com/photo-1464366400600-7168b8af0bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1769&q=80" 
+                  alt="Celebration" 
+                  class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110"
+                />
+                 <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-sm">
+                  <span class="text-[#D4AF37] border border-[#D4AF37] px-6 py-2 uppercase tracking-widest text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">View</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-24 relative">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-[#1A1A1A] to-[#1A1A1A] -z-10"></div>
+        <div class="container mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Contact Card -->
+            <div class="glass-card p-6 md:p-10 h-full flex flex-col justify-center animate-on-scroll opacity-0 -translate-x-10">
+              <h3 class="text-3xl font-serif text-white mb-8">Begin Your Journey</h3>
+              <form id="contact-form" class="space-y-6">
+                <div>
+                  <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Name</label>
+                  <input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded p-3 text-white focus:outline-none focus:border-[#D4AF37] transition-colors" placeholder="Your Name">
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Phone Number</label>
+                  <input type="tel" name="phone" required pattern="\d{10}" maxlength="10" oninput="this.value = this.value.replace(/[^0-9]/g, '')" class="w-full bg-white/5 border border-white/10 rounded p-3 text-white focus:outline-none focus:border-[#D4AF37] transition-colors" placeholder="1234567890">
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Select Date</label>
+                  <input type="date" name="date" required class="w-full bg-white/5 border border-white/10 rounded p-3 text-white focus:outline-none focus:border-[#D4AF37] transition-colors [color-scheme:dark]">
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Message</label>
+                  <textarea name="message" rows="4" required class="w-full bg-white/5 border border-white/10 rounded p-3 text-white focus:outline-none focus:border-[#D4AF37] transition-colors" placeholder="Tell us about your event"></textarea>
+                </div>
+                <button type="submit" id="submit-btn" class="w-full bg-[#D4AF37] text-black font-semibold py-4 uppercase tracking-widest hover:bg-white transition-colors duration-300 shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                  Send Inquiry
+                </button>
+              </form>
+              <div class="mt-8 pt-8 border-t border-white/10 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-[#D4AF37] shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                  </div>
+                  <span class="text-sm font-light text-gray-300">+1 (555) 000-0000</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-[#D4AF37] shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                  </div>
+                  <span class="text-sm font-light text-gray-300 break-all md:break-normal">contact@auraheights.com</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map -->
+            <div class="h-full min-h-[500px] w-full relative rounded-xl overflow-hidden glass-card border-none shadow-2xl animate-on-scroll opacity-0 translate-x-10 grayscale hover:grayscale-0 transition-all duration-700">
+               <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1614263493867!5m2!1sen!2s" 
+                width="100%" 
+                height="100%" 
+                style="border:0; filter: invert(90%) hue-rotate(180deg);" 
+                allowfullscreen="" 
+                loading="lazy">
+              </iframe>
+              <div class="absolute inset-0 pointer-events-none mix-blend-overlay bg-[#D4AF37]/10"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="bg-black py-12 border-t border-white/10">
+        <div class="container mx-auto px-6 text-center">
+          <h4 class="text-2xl font-serif text-[#D4AF37] mb-6">AURA HEIGHTS</h4>
+          <div class="flex justify-center gap-6 mb-8 text-gray-400">
+            <a href="#" class="hover:text-white transition-colors">Instagram</a>
+            <a href="#" class="hover:text-white transition-colors">Facebook</a>
+            <a href="#" class="hover:text-white transition-colors">Pinterest</a>
+          </div>
+          <p class="text-xs text-gray-600 uppercase tracking-widest">
+            &copy; 2026 Aura Heights. All Rights Reserved.
+          </p>
+        </div>
+      </footer>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
